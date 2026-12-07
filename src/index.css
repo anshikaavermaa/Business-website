@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+:root {
+  --color-cream: #f9f8f2;
+  --color-offwhite: #f6f6f4;
+  --color-mauve: #988985;
+  --color-mauve-deep: #554b48;
+  --color-stone-button: #d0c1bd;
+  --color-linen: #e2d9d1;
+  --color-plaster: #cbcac6;
+  --color-ink: #121212;
+  --color-ink-muted: #524e4b;
+
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-mono-body: "IBM Plex Mono", "Courier New", Courier, monospace;
+
+  --hlc-duration: 1s;
+  --hlc-easing: cubic-bezier(0.45, 0, 0.15, 1);
+  --content-padding: clamp(20px, 2.5vw, 48px);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-mono-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  overflow-x: clip;
+}
+
+.font-editorial {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+.font-editorial-italic {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 400;
+}
+
+.font-archival {
+  font-family: var(--font-mono-body);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom directional SVG cursors matching Object & Archive hero carousel */
+.cursor-next-arrow {
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='30' viewBox='0 0 82 56'%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cline x1='2' y1='28' x2='76' y2='28'/%3E%3Cpolyline points='54,4 78,28 54,52'/%3E%3C/g%3E%3C/svg%3E") 40 15, e-resize;
+}
+
+.cursor-prev-arrow {
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='30' viewBox='0 0 82 56'%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cline x1='80' y1='28' x2='6' y2='28'/%3E%3Cpolyline points='28,4 4,28 28,52'/%3E%3C/g%3E%3C/svg%3E") 4 15, w-resize;
+}
+
+/* Hide scrollbars cleanly for horizontal curated works carousel */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Focus visibility for keyboard navigation */
+:focus-visible {
+  outline: 1px solid currentColor;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

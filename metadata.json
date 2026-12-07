@@ -1,0 +1,6 @@
+{
+  "name": "Vesavar Art Gallery",
+  "description": "Contemporary Indian art gallery housed in a restored 1873 heritage bungalow on East Street, Camp, Pune. Curated exhibitions, paintings, sculptures, and private viewings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
